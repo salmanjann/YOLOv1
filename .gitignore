@@ -8,4 +8,5 @@ __pycache__/
 *.weights
 weights/
 .cache/
+images/
 '@ | Set-Content .gitignore
